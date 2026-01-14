@@ -1,0 +1,6 @@
+- [x] Convert config/db.js to ES modules
+- [x] Convert models/User.js to ES modules
+- [x] Convert middleware/authMiddleware.js to ES modules
+- [x] Convert middleware/roleMiddleware.js to ES modules
+- [x] Convert controllers/authController.js to ES modules
+- [x] Convert routes/authRoutes.js to ES modules
